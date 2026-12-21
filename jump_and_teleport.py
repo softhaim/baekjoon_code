@@ -37,3 +37,16 @@ def solution(n):
             n -= 1
         n //= 2 # 짝수면 텔포할거라 그냥 나누기만 함
     return ans
+
+if __name__ == "__main__":
+    n = 5
+    ans = solution(n)
+    print(f"solution({n}) = {ans}, is_correct: {ans == 2}")  # 2
+
+    n = 6
+    ans = solution(n)
+    print(f"solution({n}) = {ans}, is_correct: {ans == 2}")  # 2
+
+    n = 5000
+    ans = solution(n)
+    print(f"solution({n}) = {ans}, is_correct: {ans == 5}")  # 5
